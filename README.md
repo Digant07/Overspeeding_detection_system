@@ -40,18 +40,26 @@ See `backend/README` sections and inline comments for how to configure models an
 
 ### To Run backend :
 cd "C:\Users\digan\Coding files\SCP\overspeed-detection\backend"
+
 .\.venv\Scripts\Activate.ps1
+
 python -m pip install -r requirements.txt
+
 python -m uvicorn main:app --reload --host 0.0.0.0 --port 8000
 
 ### To Run frontend
 cd "C:\Users\digan\Coding files\SCP\overspeed-detection\frontend"
+
 npm install 
+
 npm run dev
 
 ### To Run Speed Detection 
 cd "C:\Users\digan\Coding files\SCP\overspeed-detection\backend"
+
 .\.venv\Scripts\Activate.ps1
+
 python -m pip install -r requirements.txt
+
 python speed_detection.py
 
