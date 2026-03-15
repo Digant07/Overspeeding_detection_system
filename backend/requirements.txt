@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+opencv-python
+ultralytics
+deep-sort-realtime
+easyocr
+pytesseract
+reportlab
+qrcode
+Pillow
+python-dotenv
+
